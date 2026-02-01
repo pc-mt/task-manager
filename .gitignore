@@ -128,6 +128,12 @@ data/*.txt
 data/*.csv
 !data/.gitkeep
 
+# Database files
+tasks.db
+data/tasks.db
+*.db
+*.db-journal
+
 # IDE
 .vscode/
 .idea/
